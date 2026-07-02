@@ -1,0 +1,52 @@
+---
+layout: default
+title: Experience
+permalink: /experience/
+---
+<article class="page wrap">
+  <header class="page-head">
+    <h1>Experience</h1>
+    <p class="page-subtitle">13+ years across ML platforms, search, distributed systems, and supply chain.</p>
+  </header>
+
+  <div class="timeline">
+    {%- for job in site.data.experience -%}
+    <section class="exp-item">
+      <header class="exp-head">
+        <div>
+          <h2 class="exp-role">{{ job.role }}</h2>
+          <p class="exp-company">
+            {%- if job.url -%}<a href="{{ job.url }}" target="_blank" rel="noopener">{{ job.company }}</a>{%- else -%}{{ job.company }}{%- endif -%}
+            {%- if job.location %} · {{ job.location }}{% endif -%}
+          </p>
+        </div>
+        <span class="exp-period">{{ job.period }}</span>
+      </header>
+
+      {%- if job.summary -%}<p class="exp-summary">{{ job.summary }}</p>{%- endif -%}
+
+      {%- if job.points -%}
+      <ul class="exp-points">
+        {%- for p in job.points -%}<li>{{ p }}</li>{%- endfor -%}
+      </ul>
+      {%- endif -%}
+
+      {%- for g in job.groups -%}
+      <div class="exp-group">
+        {%- if g.heading -%}<h3>{{ g.heading }}</h3>{%- endif -%}
+        <ul class="exp-points">
+          {%- for p in g.points -%}<li>{{ p }}</li>{%- endfor -%}
+        </ul>
+      </div>
+      {%- endfor -%}
+
+      {%- if job.stack -%}
+      <p class="exp-stack">
+        <span class="exp-stack-label">Stack</span>
+        {%- for t in job.stack -%}<span class="tag">{{ t }}</span>{%- endfor -%}
+      </p>
+      {%- endif -%}
+    </section>
+    {%- endfor -%}
+  </div>
+</article>

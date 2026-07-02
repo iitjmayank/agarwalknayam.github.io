@@ -1,30 +1,68 @@
-# Edit this list to manage your Projects page — no HTML needed.
-# Each entry: name, year, blurb, and an optional url.
-#
-# NOTE: these are pulled from your LinkedIn (2011–2014) as a starting
-# point. They're dated — replace or trim with the work you'd rather show.
+# Flagship projects & initiatives — rendered on /projects/.
+# Fields: name, company (optional), year, url (optional), blurb.
 
-- name: "Microsoft Office for Android (K2)"
+- name: Search & Discovery Platform
+  company: Zepto
+  year: "2023–present"
+  url: ""
+  blurb: "Search infrastructure built from scratch — LLM-augmented autosuggestion, query understanding (intent prediction, correction, segmentation), semantic retrieval, and cohort-aware MoE ranking over millions of daily queries."
+
+- name: GenAI / Agentic AI Platform
+  company: Zepto
+  year: "2024"
+  url: ""
+  blurb: "A production GenAI development platform letting cross-functional teams ship AI solutions, with built-in observability, cost tracking, and A/B testing."
+
+- name: Supply-Chain Technology Stack
+  company: Zepto
+  year: "2023"
+  url: ""
+  blurb: "End-to-end supply-chain systems: dark-store management, mother-hub operations, and inbound/outbound logistics workflows, plus inventory control that cut carrying costs and waste by 35%."
+
+- name: Last-Mile Logistics Optimization Engine
+  company: Zepto
+  year: "2023"
+  url: ""
+  blurb: "Optimization engine integrating route planning, rider allocation, and delivery-prediction models for last-mile delivery."
+
+- name: GI Core Insurance Platform
+  company: Navi Technologies
+  year: "2022"
+  url: ""
+  blurb: "General-insurance core platform (product, premium, policy, payments) built ground-up, scaling at 99.9% uptime, alongside a ticket-management and workflow-engine platform."
+
+- name: GoFood Post-Order Experience
+  company: Gojek
+  year: "2020"
+  url: ""
+  blurb: "Post-ordering experience for GoFood across SE Asia (1.6M daily orders) — real-time order tracking and a fault-tolerant order state machine with <0.1% error rate; lifted conversion 88% → 93%."
+
+- name: Collections Recommendation Framework
+  company: Swiggy
+  year: "2019"
+  url: ""
+  blurb: "A Netflix-inspired collections framework for merchandised, personalized food recommendations using context-aware collaborative filtering."
+
+- name: Bottr — Personalized AI Assistants
+  company: Help Inc.
+  year: "2017"
+  url: ""
+  blurb: "Native-iOS (VIPER) app for personalized AI assistants, backed by a knowledge-graph generation pipeline (Wikipedia data, OpenIE, entity extraction, POS tagging) for automated responses."
+
+- name: HelpTap — P2P Expert Platform
+  company: Help Inc.
+  year: "2017"
+  url: ""
+  blurb: "A chat-first peer-to-peer platform connecting users with domain experts via query matching and expert scoring, with semantic question-matching at 85% response accuracy."
+
+- name: Microsoft Office for Android (K2)
+  company: Microsoft
   year: "2014"
   url: ""
-  blurb: "Worked on Word, Excel and PowerPoint for Android tablets — owned features including SendASmile feedback, crash reporting, and telemetry."
+  blurb: "Shipped Word, Excel, and PowerPoint on Android to 10M+ users — owned telemetry and crash-reporting features — plus a self-healing CI/CD system that raised build reliability 75% → 95%."
 
-- name: "AudioNote"
+- name: AudioNote
+  company: Microsoft
   year: "2014"
   url: ""
-  blurb: "A utility Android app that won the People's Choice award and Second Runner-up at a 2-day hackathon."
-
-- name: "Self Heal System"
-  year: "2013"
-  url: ""
-  blurb: "Reliability automation that improved a key system metric from 97% to 99.99%."
-
-- name: "Hospital Process Automation (NFC)"
-  year: "2012"
-  url: ""
-  blurb: "Internship project: an Android app automating hospital workflows using NFC tags (Java, Android SDK, PHP, MySQL)."
-
-- name: "Building a Modern Computer from First Principles (HACK)"
-  year: "2011"
-  url: ""
-  blurb: "Built a working computer from logic gates up, following the Nand2Tetris approach."
+  blurb: "An innovative note-taking Android app that won the People's Choice Award and 2nd place in a company-wide 2-day hackathon."

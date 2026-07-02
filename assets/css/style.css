@@ -186,6 +186,34 @@ a:hover { color: var(--accent); border-color: var(--accent); }
   border-top: 1px solid var(--line);
   font-size: 0.95rem;
 }
+.post-share {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.post-share-label {
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 3px 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  transition: border-color .15s ease, color .15s ease;
+}
+.share-btn:hover { border-color: var(--accent); color: var(--accent); }
+.share-btn svg { width: 12px; height: 12px; flex: none; }
+.post-back { display: inline-block; }
 
 /* ---- prose (long-form body) ---- */
 .prose { font-size: 1.12rem; }
@@ -299,4 +327,61 @@ a:hover { color: var(--accent); border-color: var(--accent); }
   .hero { padding: 64px 24px 48px; }
   .post-row { flex-direction: column; gap: 4px; }
   .post-row time { flex-basis: auto; }
+  .exp-role { font-size: 1.3rem; }
+  .exp-period { font-size: 0.8rem; }
+}
+
+/* ---- experience / timeline ---- */
+.timeline { margin-top: 4px; }
+.exp-item { padding: 34px 0; border-top: 1px solid var(--line); }
+.exp-item:first-child { border-top: none; padding-top: 4px; }
+.exp-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.exp-role {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.exp-company { margin: 4px 0 0; color: var(--muted); font-size: 1rem; }
+.exp-company a { border-bottom: none; }
+.exp-period {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.exp-summary { margin: 14px 0 0; color: #3a3833; }
+.exp-group { margin-top: 20px; }
+.exp-group h3 {
+  font-family: var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 0.76rem;
+  color: var(--muted);
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.exp-points { margin: 12px 0 0; padding-left: 1.2em; }
+.exp-points li { margin-top: 7px; line-height: 1.6; }
+.exp-stack {
+  margin: 20px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.exp-stack-label {
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 600;
+  margin-right: 4px;
 }

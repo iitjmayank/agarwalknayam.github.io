@@ -1,0 +1,104 @@
+# Career history — rendered on /experience/.
+# Each role: role, company, location, period, summary, then either a flat
+# `points:` list and/or grouped `groups:` (heading + points), plus `stack:`.
+
+- role: Principal Architect
+  company: Zepto
+  location: Bangalore
+  period: Nov 2022 – Present
+  summary: >-
+    Led technical strategy for platform availability, infrastructure
+    optimization, and platform initiatives during the hypergrowth phase —
+    scaling operations 10x while strengthening unit economics ahead of IPO
+    readiness.
+  groups:
+    - heading: Platform & Applications
+      points:
+        - Architected comprehensive search infrastructure from scratch — LLM-augmented autosuggestion, query understanding (intent prediction, correction, segmentation), semantic retrieval, and cohort-aware MoE ranking — processing millions of daily queries with measurable uplifts in orders/day, AOV, and gross profit.
+        - Drove a GenAI development platform empowering cross-functional teams to ship production-ready AI solutions, with built-in observability, cost tracking, and A/B testing.
+    - heading: Platform Modernization & Scale
+      points:
+        - Led migration from a monolith to microservices, improving platform availability from 94.6% to 98.7% and enabling independent service scaling.
+        - Architected systems supporting 10x growth from 250K to 2.5M orders/day with higher reliability and reduced system-wide failure impact.
+        - Built a real-time observability framework across distributed systems, cutting MTTR by 60% and enabling proactive issue detection.
+    - heading: Cost Optimization & Infrastructure
+      points:
+        - Spearheaded an enterprise-wide infrastructure optimization initiative, reducing cloud spend by 47% while holding performance SLAs — directly strengthening unit economics.
+        - Designed cost-aware auto-scaling strategies, optimizing resource utilization across 200+ microservices.
+        - Established FinOps practices and tooling for continuous cost monitoring across engineering teams.
+    - heading: Supply Chain & Logistics Systems
+      points:
+        - Designed the end-to-end supply-chain technology stack — dark-store management, mother-hub operations, and inbound/outbound logistics workflows.
+        - Implemented inventory control systems for precise stock management, reducing carrying costs and waste by 35%.
+        - Built a last-mile logistics optimization engine integrating route planning, rider allocation, and delivery prediction models.
+    - heading: Technical Leadership
+      points:
+        - Defined the technical roadmap and architecture standards across platform, data, and infrastructure domains.
+        - Mentored 20+ engineers across teams, establishing a culture of technical excellence and operational discipline.
+        - Drove adoption of modern practices — GitOps, infrastructure-as-code, automated testing, and observability-first design.
+  stack: [Kubernetes, AWS, Microservices, "Dify (Agentic AI)", Python, Go, OpenSearch, Redis, PostgreSQL, MongoDB, Kafka, Prometheus, Grafana]
+
+- role: Engineering Lead
+  company: Navi Technologies
+  location: Bangalore
+  period: Aug 2021 – Oct 2022
+  summary: >-
+    Led General Insurance (GI) and CRM engineering teams, building the core
+    insurance platform and operational systems from the ground up.
+  points:
+    - Built the GI core platform (product, premium, policy, payments), scaling with 99.9% uptime.
+    - Architected a ticket-management system and workflow-engine platform, powering chatbot flows for automated customer query resolution and business workflow automation.
+    - Fostered an observability culture across GI and CRM teams, cutting incident response time by 50%.
+    - Established a framework for tech-debt identification and prioritization, improving maintainability and development velocity.
+    - Led two engineering teams of 6 (GI) and 7 (CRM), owning end-to-end delivery and technical decision-making.
+  stack: [Java, Spring Boot, PostgreSQL, Kafka, Redis, AWS, Kubernetes]
+
+- role: Tech Lead (L4)
+  company: Gojek India
+  location: Gurgaon
+  period: Nov 2019 – Aug 2021
+  summary: >-
+    Led the post-ordering experience for GoFood (Indonesia, Singapore, Thailand,
+    Vietnam), serving 1.6M daily orders.
+  points:
+    - Drove a 5% increase in business conversion (88% → 93%) through systematic optimization of post-order customer, merchant, and driver experiences.
+    - Architected real-time order tracking and notification systems handling millions of concurrent connections.
+    - Designed a fault-tolerant order state-management system with <0.1% error rate across a distributed architecture.
+    - Led a team of 4 backend engineers, 2 frontend engineers, and 1 QA — responsible for hiring, coaching, and technical mentorship.
+  stack: [Go, PostgreSQL, Redis, Kafka, AWS, Kubernetes]
+
+- role: Backend Engineer
+  company: Swiggy
+  location: Storefront Team, Bangalore
+  period: Jan 2018 – Nov 2019
+  summary: Built recommendation and merchandising systems for the food-discovery platform.
+  points:
+    - Designed and implemented a Netflix-inspired collections framework enabling merchandised and personalized recommendations via context-aware collaborative filtering.
+    - Contributed to the 300K daily orders milestone through improved discovery and conversion optimization.
+    - Introduced Menu Items as a first-class entity, enabling business-driven assortment capabilities and dynamic item recommendations.
+    - Hired and mentored engineers at SDE2 and SDE3 levels, establishing technical standards for the team.
+  stack: [Java, Spring Boot, Elasticsearch, Redis, PostgreSQL, AWS]
+
+- role: Co-Founder / CTO
+  company: Help Inc.
+  location: Delaware / Bangalore
+  period: Jan 2016 – Dec 2018
+  summary: Founded and led engineering for AI-powered conversational platforms.
+  points:
+    - Built and led a team of 7 engineers (5 dev, 2 QA), defining product roadmap and engineering execution.
+    - Architected Bottr using VIPER architecture and native iOS development for personalized AI assistants.
+    - Developed a knowledge-graph generation pipeline using publicly available data (Wikipedia), OpenIE, entity extraction, and POS tagging for automated response generation.
+    - Built HelpTap, a chat-first P2P platform connecting users with domain experts based on query matching and expert scoring.
+    - Implemented spell-correction and semantic question-matching algorithms achieving 85% response accuracy.
+  stack: ["iOS (Swift)", Python, "NLP (OpenIE, POS tagging)", Neo4j, PostgreSQL, AWS]
+
+- role: Software Development Engineer
+  company: Microsoft
+  location: Hyderabad
+  period: Jul 2013 – Dec 2015
+  summary: Shipped the Office suite on Android to 10M+ users and built CI/CD reliability systems.
+  points:
+    - "K2 Project: launched the Office suite (Word, Excel, PowerPoint) on Android, owning telemetry and crash-reporting features for millions of users."
+    - Designed and implemented a self-healing CI/CD system, raising build reliability from 75% to 95% and enabling faster collaborative development for globally distributed teams.
+    - "AudioNote: won the People's Choice Award and 2nd place in a company-wide 2-day Android hackathon for an innovative note-taking app."
+  stack: ["Android (Java)", "C++", Azure, CI/CD tooling]

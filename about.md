@@ -1,43 +1,47 @@
 ---
 layout: page
 title: About
-subtitle: "Principal architect and technical leader — 12+ years building platforms at scale."
+subtitle: "Principal Architect — 13+ years building platforms at scale."
 permalink: /about/
 ---
 
-I'm **Mayank Agarwal** — a Principal Architect and technical leader based in
-**Bangalore, India**, with **12+ years** building 0-to-1 platforms and leading
-engineering teams at scale. I'm currently at
-**[Zepto](https://www.zeptonow.com/)**.
+I'm **Mayank Agarwal**, a Principal Architect at
+**[Zepto](https://www.zepto.com/)**, based in **Bangalore, India**. Over
+**13+ years** I've built 0-to-1 ML platforms, search infrastructure, and
+supply-chain systems at scale.
 
-At Zepto I've scaled the infrastructure **10x while cutting cloud costs by 47%**,
-and architected a search and discovery platform with ML-powered layers that
-processes **millions of daily queries**. I built the end-to-end supply-chain
-technology stack — dark-store management, inventory control (a **35% cost
-reduction**), and last-mile logistics optimization — and designed a production
-**agentic AI platform** serving business-critical applications.
+At Zepto I scaled the platform **10x** while **reducing cloud costs by 47%**. I
+architected a comprehensive search and discovery platform — data pipelines
+powering ML layers (autosuggestion, intent prediction, semantic retrieval, and
+MoE ranking) processing **millions of daily queries** — and built the end-to-end
+supply-chain technology stack: dark-store management, inventory planning and
+control (**35% cost reduction**), and last-mile logistics optimization. I also
+designed a production **agentic AI platform** serving business-critical
+applications.
 
-My work spans technical leadership, distributed systems, ML infrastructure,
-search architecture, and supply-chain operations, with measurable impact on
-engagement, GMV, and operational efficiency — and a focus on mentoring the
-teams that build it.
+My work spans ML infrastructure, distributed systems, search architecture,
+supply-chain operations, real-time data pipelines, and DevOps — with measurable
+impact on engagement, GMV, operational efficiency, and unit economics.
 
-I studied at the **Indian Institute of Technology, Jodhpur** (2009–2013).
-Earlier in my career I worked on consumer software at scale — including
-**Microsoft Office for Android** — across teams in Bengaluru, Gurgaon, and
-Hyderabad.
+## Areas of expertise
 
-## What I'm into
+- ML infrastructure &amp; applied ML — search, ranking, recommendations, agentic AI
+- Distributed systems &amp; microservices at scale
+- Search &amp; discovery architecture
+- Supply-chain &amp; logistics systems
+- Real-time data pipelines
+- DevOps, FinOps &amp; observability
+- Technical leadership &amp; mentorship
 
-- **Problem solving** — the part I enjoy most, whatever the domain
-- Distributed systems and ML infrastructure
-- Search architecture and, lately, agentic AI
+## Education
 
-## Now
-
-Tinkering with AI agents.
+**B.Tech, Computer Science &amp; Engineering** — Indian Institute of Technology
+(IIT) Jodhpur · 2009–2013
 
 ## Get in touch
 
-The best way to reach me is **[agarwal.knayam@gmail.com](mailto:agarwal.knayam@gmail.com)**
-— or find me on the links in the footer.
+- **Email:** [agarwal.knayam@gmail.com](mailto:agarwal.knayam@gmail.com)
+- **LinkedIn:** [linkedin.com/in/agarwalknayam](https://www.linkedin.com/in/agarwalknayam/)
+- **Location:** Bangalore, India
+
+For the full story, see my [work history →]({{ '/experience/' | relative_url }}).

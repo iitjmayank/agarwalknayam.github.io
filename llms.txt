@@ -1,0 +1,21 @@
+---
+layout: none
+---
+# Mayank Agarwal
+
+> Principal Architect at Zepto (Bangalore, India) with 13+ years building 0-to-1 ML platforms, search infrastructure, and supply-chain systems at scale. This is his personal website — bio, career history, projects, and writing.
+
+## Pages
+- [About]({{ "/about/" | absolute_url }}): Bio, areas of expertise, education (B.Tech, IIT Jodhpur), and contact.
+- [Experience]({{ "/experience/" | absolute_url }}): Full career history — Zepto, Navi Technologies, Gojek, Swiggy, Help Inc. (Co-founder/CTO), and Microsoft.
+- [Projects]({{ "/projects/" | absolute_url }}): Flagship projects across search, GenAI, supply chain, logistics, and recommendations.
+- [Writing]({{ "/blog/" | absolute_url }}): Essays and notes.
+
+## Writing
+{% for post in site.posts -%}
+- [{{ post.title }}]({{ post.url | absolute_url }}){% if post.subtitle %}: {{ post.subtitle }}{% endif %}
+{% endfor %}
+## Contact
+- Email: {{ site.social.email }}
+- LinkedIn: {{ site.social.linkedin }}
+- GitHub: https://github.com/{{ site.social.github }}

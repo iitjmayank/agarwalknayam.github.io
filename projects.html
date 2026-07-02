@@ -8,7 +8,7 @@ permalink: /projects/
 <ul class="project-grid">
   {%- for p in site.data.projects -%}
   <li class="project-item">
-    <p class="project-meta">{{ p.year }}</p>
+    <p class="project-meta">{{ p.year }}{% if p.company %} · {{ p.company }}{% endif %}</p>
     <h3>
       {%- if p.url and p.url != "" -%}
         <a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>

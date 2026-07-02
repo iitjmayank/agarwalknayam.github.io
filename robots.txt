@@ -1,0 +1,26 @@
+---
+layout: none
+---
+# https://agarwalknayam.com/robots.txt
+# All crawlers welcome — including AI / LLM crawlers.
+
+User-agent: *
+Allow: /
+
+# Explicitly welcoming AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}

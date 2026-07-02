@@ -1,0 +1,34 @@
+{%- comment -%}
+Rich Person schema for the home page — enriches the entity for search
+engines (Knowledge Panel) and AI models beyond what jekyll-seo-tag emits.
+{%- endcomment -%}
+{%- if page.url == "/" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "{{ site.url }}/#person",
+  "name": "{{ site.author }}",
+  "url": "{{ site.url }}{{ site.baseurl }}/",
+  "image": "{{ '/assets/img/og-card.png' | absolute_url }}",
+  "jobTitle": "Principal Architect",
+  "worksFor": { "@type": "Organization", "name": "Zepto", "url": "https://www.zepto.com/" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology, Jodhpur" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Bangalore", "addressRegion": "Karnataka", "addressCountry": "IN" },
+  "email": "mailto:{{ site.social.email }}",
+  "sameAs": [
+    "{{ site.social.linkedin }}",
+    "https://github.com/{{ site.social.github }}"
+  ],
+  "knowsAbout": [
+    "ML Infrastructure",
+    "Distributed Systems",
+    "Search Architecture",
+    "Supply Chain Systems",
+    "Real-time Data Pipelines",
+    "Agentic AI",
+    "DevOps"
+  ]
+}
+</script>
+{%- endif -%}

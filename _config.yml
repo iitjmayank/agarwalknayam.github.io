@@ -2,7 +2,7 @@
 # TODO: edit these to taste — they appear in the title bar, footer,
 # and SEO/social metadata.
 title: Mayank Agarwal
-tagline: "Principal architect — distributed systems, ML, and AI agents."   # short phrase shown under the name on the home page
+tagline: "Principal Architect at Zepto — building ML platforms, search & supply-chain systems at scale."   # short phrase shown under the name on the home page
 description: >-
   Personal website of Mayank Agarwal — writing, projects, and notes.
 author: Mayank Agarwal
@@ -24,7 +24,7 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "" }
-    values: { layout: page }
+    values: { layout: page, image: /assets/img/og-card.png }
 
 # GitHub-Pages-whitelisted plugins only (work natively, no extra setup).
 plugins:
@@ -34,9 +34,15 @@ plugins:
 
 # ─── Navigation (top bar) ──────────────────────────────────────
 nav:
-  - { title: About,    url: /about/ }
-  - { title: Writing,  url: /blog/ }
-  - { title: Projects, url: /projects/ }
+  - { title: About,      url: /about/ }
+  - { title: Experience, url: /experience/ }
+  - { title: Projects,   url: /projects/ }
+  - { title: Writing,    url: /blog/ }
+
+# ─── Social sharing / SEO ──────────────────────────────────────
+image: /assets/img/og-card.png     # default Open Graph / share image
+twitter:
+  card: summary_large_image        # large image card on X/Twitter
 
 # ─── Social links (footer). Leave blank to hide. ───────────────
 social:
