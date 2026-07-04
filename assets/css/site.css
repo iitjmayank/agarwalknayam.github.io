@@ -50,7 +50,16 @@ a:hover { color: var(--accent); border-color: var(--accent); }
 .site-main { flex: 1 0 auto; }
 
 /* ---- header / nav ---- */
-.site-header { border-bottom: 1px solid var(--line); background: var(--bg); }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);                         /* fallback for no backdrop-filter */
+  background: rgba(250, 250, 248, 0.82);
+  -webkit-backdrop-filter: saturate(180%) blur(10px);
+  backdrop-filter: saturate(180%) blur(10px);
+}
 .header-inner {
   max-width: var(--maxw-wide);
   display: flex;
@@ -99,6 +108,34 @@ a:hover { color: var(--accent); border-color: var(--accent); }
 }
 .hero-body { max-width: var(--maxw); font-size: 1.12rem; color: #3a3833; }
 .hero-body p { margin: 0 0 1em; }
+.home-links { margin-top: 1.5em; }
+
+/* connect / "ask me anything" call-to-action */
+.connect {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.connect-q {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+.connect-cta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+}
+.connect-cta > a {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.connect-alt { color: var(--muted); font-size: 0.95rem; }
 
 /* section header (home) */
 .home-writing { max-width: var(--maxw-wide); padding-bottom: 80px; }
