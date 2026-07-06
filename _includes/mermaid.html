@@ -1,0 +1,13 @@
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  // Jekyll (kramdown + rouge) renders ```mermaid as .language-mermaid code blocks.
+  // Convert them into <div class="mermaid"> containers, then render.
+  document.querySelectorAll('.language-mermaid').forEach((el) => {
+    const div = document.createElement('div');
+    div.className = 'mermaid';
+    div.textContent = el.textContent.trim();
+    el.replaceWith(div);
+  });
+  mermaid.initialize({ startOnLoad: false, theme: 'neutral' });
+  mermaid.run();
+</script>

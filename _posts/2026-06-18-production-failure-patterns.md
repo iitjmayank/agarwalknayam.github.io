@@ -70,6 +70,8 @@ This is the "I only changed my service" trap. Infrastructure is often more share
 
 **Why it keeps happening:** "shared infrastructure" is invisible in most mental models of a system. You can see your own service's dependency graph; you usually can't see who else depends on the same ALB, the same API gateway, or the same config file.
 
+> **Deep dive:** I expanded this pattern into a full post — [Global Scope / Shared Infrastructure Blast Radius]({% post_url 2026-06-27-shared-infrastructure-blast-radius %}) — covering shared databases, Redis, global config files, task queues, and DNS/connection-pool skew.
+
 ---
 
 ## 5. Database Connection Pool Misconfiguration
@@ -96,6 +98,8 @@ Message queues promise durability and ordering, but only if you actually configu
 - A consumer hits a malformed message, enters a crash loop, and nobody notices because lag alerting isn't wired up — it's caught by user complaints instead of monitoring.
 
 **Why it keeps happening:** "the queue will handle it" is a comforting assumption that's only true if someone actually configured the durability guarantees you're relying on.
+
+> **Deep dive:** I expanded this one into a full post — [Kafka Reliability Assumptions That Will Cost You Orders]({% post_url 2026-07-06-kafka-reliability-assumptions %}) — covering silent consumer death, `acks=1` message loss, publish-context cancellation, schema evolution, idempotency, and dead-letter queues.
 
 ---
 

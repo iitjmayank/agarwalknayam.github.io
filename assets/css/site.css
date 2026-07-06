@@ -294,6 +294,34 @@ a:hover { color: var(--accent); border-color: var(--accent); }
 .prose li + li { margin-top: 0.4em; }
 .prose hr { border: none; border-top: 1px solid var(--line); margin: 2.4em 0; }
 .prose img { border-radius: 8px; }
+.prose .mermaid { margin: 1.8em 0; text-align: center; }
+.prose .mermaid svg { max-width: 100%; height: auto; }
+
+/* tables */
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.8em 0;
+  font-size: 0.98rem;
+}
+.prose th,
+.prose td {
+  text-align: left;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.prose thead th {
+  border-bottom: 2px solid var(--line);
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.prose tbody tr:last-child td { border-bottom: none; }
+.prose td:first-child { white-space: nowrap; color: var(--muted); }
 
 /* ---- projects grid ---- */
 .project-grid {
