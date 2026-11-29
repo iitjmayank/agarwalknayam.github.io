@@ -1,6 +1,7 @@
 ---
 title: "Global Scope / Shared Infrastructure Blast Radius"
 subtitle: "Patterns drawn from real production incidents at a high-scale e-commerce platform."
+description: "Patterns drawn from real production incidents at a high-scale e-commerce platform."
 date: 2026-06-27
 image: /assets/img/posts/shared-infrastructure-blast-radius.png
 tags: [reliability, systems]

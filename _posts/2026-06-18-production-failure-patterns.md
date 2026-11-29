@@ -1,6 +1,7 @@
 ---
 title: "10 Production Failure Patterns I Keep Seeing (And Why They Never Really Go Away)"
 subtitle: "Dozens of post-incident reports, the same handful of failure shapes — each time wearing different clothes."
+description: "Dozens of post-incident reports, the same handful of failure shapes — each time wearing different clothes."
 date: 2026-06-18
 image: /assets/img/posts/production-failure-patterns.png
 tags: [reliability, systems]

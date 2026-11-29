@@ -1,6 +1,7 @@
 ---
 title: "Sub-Second Search on OpenSearch OR2: Notes on the AWS Write-Up"
 subtitle: "Why an instance family built for logs ended up serving product search at Zepto - and the one idea that made it possible."
+description: "Why an instance family built for logs ended up serving product search at Zepto - and the one idea that made it possible."
 date: 2026-08-17
 image: /assets/img/posts/sub-second-search-on-opensearch-or2.png
 tags: [search, opensearch, aws]

@@ -1,6 +1,7 @@
 ---
 title: "Claude Code vs Codex Is the Wrong Question"
 subtitle: "Six months of shipping real code with both. Neither wins clean - here's where each one does."
+description: "Six months of shipping real code with both. Neither wins clean - here's where each one does."
 date: 2026-05-04
 image: /assets/img/posts/claude-code-vs-codex-is-the-wrong-question.png
 tags: [ai-agents, claude-code, engineering]

@@ -1,6 +1,7 @@
 ---
 title: "Where AI Coding Agents Break: Six Failure Patterns From 853 Conversations"
 subtitle: "Six months of shipping with Claude Code, 30+ repos, and the hooks I built to catch what the agent couldn't."
+description: "Six months of shipping with Claude Code, 30+ repos, and the hooks I built to catch what the agent couldn't."
 date: 2026-04-27
 image: /assets/img/posts/where-ai-coding-agents-break.png
 tags: [ai-agents, claude-code, engineering]

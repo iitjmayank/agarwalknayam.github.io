@@ -1,6 +1,7 @@
 ---
 title: "A Runtime for Millions of Agents"
 subtitle: "The high-level design: requirements, every component, the data model, key flows, why gVisor, and why Agent Substrate is not the foundation."
+description: "The high-level design: requirements, every component, the data model, key flows, why gVisor, and why Agent Substrate is not the foundation."
 date: 2026-10-06
 image: /assets/img/posts/runtime-for-millions-of-agents.png
 tags: [agents, infrastructure, architecture]

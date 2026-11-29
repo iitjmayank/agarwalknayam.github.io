@@ -2,6 +2,7 @@
 layout: page
 title: About
 subtitle: "An IC leader: I set technical direction, build the critical path, and grow the engineers around me."
+description: "IC leader at Zepto: company-wide technical direction, hands-on on the critical path, and growing staff+ engineers. Results across scale, reliability, unit economics and AI-native engineering."
 permalink: /about/
 ---
 

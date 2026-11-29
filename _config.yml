@@ -2,9 +2,11 @@
 # TODO: edit these to taste — they appear in the title bar, footer,
 # and SEO/social metadata.
 title: Mayank Agarwal
-tagline: "I set technical direction across the company, and still build the hardest parts myself."   # shown under the role line on the home page
+tagline: "Distinguished Engineer and IC leader — search, ML, supply chain & platform at scale"   # home page <title> and search snippets
 description: >-
-  Personal website of Mayank Agarwal — writing, projects, and notes.
+  Mayank Agarwal is a Distinguished Engineer at Zepto and an IC leader who sets
+  technical direction across search, ML, supply chain and platform. Writing on
+  AI agents, reliability and engineering at scale.
 author: Mayank Agarwal
 
 # ─── Profile: the single source for role & experience ─────────
@@ -16,6 +18,7 @@ profile:
   previous_role: "Principal Architect / Sr. Director"
   company: Zepto
   company_url: "https://www.zepto.com/"
+  pitch: "I set technical direction across the company, and still build the hardest parts myself."   # shown under my name on the home page
   reports_to: CTO
   team_size: "30+"          # Infrastructure Platform team I lead
   staff_plus: "25"          # staff+ IC org I grew from zero

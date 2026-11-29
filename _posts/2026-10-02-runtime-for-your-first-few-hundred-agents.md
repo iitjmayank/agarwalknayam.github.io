@@ -1,6 +1,7 @@
 ---
 title: "A Runtime for Your First Few Hundred Agents"
 subtitle: "Eight design rules, a deliberate scope, and the pod-per-session baseline - plus five public stories of where it runs out."
+description: "Eight design rules, a deliberate scope, and the pod-per-session baseline - plus five public stories of where it runs out."
 date: 2026-10-02
 image: /assets/img/posts/runtime-for-your-first-few-hundred-agents.png
 tags: [agents, infrastructure, kubernetes]

@@ -1,6 +1,7 @@
 ---
 title: "Hiring and Onboarding Engineers When Agents Write the Code"
 subtitle: "The funnel screens hard for what agents are best at, and the old onboarding ramp is the work agents now finish in 20 minutes."
+description: "The funnel screens hard for what agents are best at, and the old onboarding ramp is the work agents now finish in 20 minutes."
 date: 2026-05-05
 image: /assets/img/posts/hiring-and-onboarding-in-the-agent-era.png
 tags: [ai-agents, engineering-leadership, hiring]

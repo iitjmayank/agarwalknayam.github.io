@@ -1,6 +1,7 @@
 ---
 title: "Agents Are Not Web Services"
 subtitle: "Four products that look nothing alike, and the five runtime problems they all share."
+description: "Four products that look nothing alike, and the five runtime problems they all share."
 date: 2026-10-01
 image: /assets/img/posts/agents-are-not-web-services.png
 tags: [agents, infrastructure, systems]
