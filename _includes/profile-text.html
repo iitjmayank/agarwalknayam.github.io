@@ -1,0 +1,10 @@
+{%- comment -%}
+Fills profile placeholders in text from _data files, which can't use Liquid:
+%TEAM% %STAFFPLUS% %ORG% %ORGPEAK%  (values from `profile` in _config.yml).
+Usage: {% include profile-text.html text=some.string %}
+{%- endcomment -%}
+{{- include.text
+    | replace: "%TEAM%", site.profile.team_size
+    | replace: "%STAFFPLUS%", site.profile.staff_plus
+    | replace: "%ORGPEAK%", site.profile.eng_org_peak
+    | replace: "%ORG%", site.profile.eng_org -}}

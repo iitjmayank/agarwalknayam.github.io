@@ -8,5 +8,13 @@
   </main>
   {%- include footer.html -%}
   {%- if page.mermaid -%}{%- include mermaid.html -%}{%- endif -%}
+  <script>
+    // Keep "years of experience" current between rebuilds (see _includes/years.html).
+    document.querySelectorAll("[data-years-since]").forEach(function (el) {
+      var p = el.getAttribute("data-years-since").split("-"), now = new Date();
+      var y = now.getFullYear() - +p[0] - (now.getMonth() + 1 < +p[1] ? 1 : 0);
+      if (y > 0) el.textContent = y + "+";
+    });
+  </script>
 </body>
 </html>

@@ -3,12 +3,17 @@ layout: home
 heading: "Hi, I'm Mayank."
 ---
 <p>
-  I'm a Principal Architect at
-  <a href="https://www.zepto.com/" target="_blank" rel="noopener">Zepto</a>,
-  where I've spent the last few years building ML platforms, search, and the
-  supply-chain systems behind millions of daily orders. Thirteen-odd years in,
-  I still get a real kick out of untangling a genuinely hard problem — and
-  lately, out of teaching AI agents to pull their weight.
+  I'm a {{ site.profile.role }} at
+  <a href="{{ site.profile.company_url }}" target="_blank" rel="noopener">{{ site.profile.company }}</a>,
+  reporting to the {{ site.profile.reports_to }}. I own technical direction across the
+  company — search, ML, supply chain and platform — for an engineering org of
+  {{ site.profile.eng_org }}, and I still build the hardest parts myself. I built
+  Zepto's staff+ engineering track from zero to {{ site.profile.staff_plus }} engineers,
+  and I lead the Infrastructure Platform team of {{ site.profile.team_size }}.
+</p>
+<p>
+  {% include years.html %} years in, I still get a real kick out of untangling a
+  genuinely hard problem — and lately, out of teaching AI agents to pull their weight.
 </p>
 <p>
   Away from the keyboard, I'm a father of two daughters, and the best hours of

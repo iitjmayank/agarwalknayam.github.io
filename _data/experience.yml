@@ -2,40 +2,43 @@
 # Each role: role, company, location, period, summary, then either a flat
 # `points:` list and/or grouped `groups:` (heading + points), plus `stack:`.
 
-- role: Principal Architect
+- current: true   # role & previous role come from `profile` in _config.yml
   company: Zepto
   location: Bangalore
   period: Nov 2022 – Present
   summary: >-
-    Led technical strategy for platform availability, infrastructure
-    optimization, and platform initiatives during the hypergrowth phase —
-    scaling operations 10x while strengthening unit economics ahead of IPO
-    readiness.
+    IC leader reporting to the CTO, with company-wide technical direction
+    across search, ML, supply chain and platform for an engineering org of
+    %ORG%. Still hands-on in architecture, design reviews and critical-path
+    code. Through hypergrowth and IPO readiness: 10x scale, cost per order
+    down 50%, Sev-1 incidents from about one a quarter to about one a year.
   groups:
-    - heading: Platform & Applications
+    - heading: Technical Direction
       points:
-        - Architected comprehensive search infrastructure from scratch — LLM-augmented autosuggestion, query understanding (intent prediction, correction, segmentation), semantic retrieval, and cohort-aware MoE ranking — processing millions of daily queries with measurable uplifts in orders/day, AOV, and gross profit.
-        - Drove a GenAI development platform empowering cross-functional teams to ship production-ready AI solutions, with built-in observability, cost tracking, and A/B testing.
-    - heading: Platform Modernization & Scale
+        - Own the multi-year technical roadmap and architecture standards across platform, data, ML and infrastructure.
+        - Led the move from a monolith to microservices, improving availability from 94.6% to 98.7% and letting teams scale and ship independently.
+        - Architected the search and discovery platform from scratch — LLM-augmented autosuggestion, query understanding (intent prediction, correction, segmentation), semantic retrieval and cohort-aware MoE ranking — with measurable uplift in orders/day, AOV and gross profit.
+        - Designed the end-to-end supply-chain technology stack — dark-store management, mother-hub operations, inbound/outbound logistics and last-mile optimization (route planning, rider allocation, delivery prediction).
+    - heading: Scale & Reliability
       points:
-        - Led migration from a monolith to microservices, improving platform availability from 94.6% to 98.7% and enabling independent service scaling.
-        - Architected systems supporting 10x growth from 250K to 2.5M orders/day with higher reliability and reduced system-wide failure impact.
-        - Built a real-time observability framework across distributed systems, cutting MTTR by 60% and enabling proactive issue detection.
-    - heading: Cost Optimization & Infrastructure
+        - Architected for 10x growth, from 250K to 2.5M orders/day, with lower system-wide failure impact.
+        - Cut Sev-1 incidents from about one a quarter to about one a year.
+        - Built a real-time observability framework across distributed systems, cutting MTTR by 60%.
+    - heading: Unit Economics
       points:
-        - Spearheaded an enterprise-wide infrastructure optimization initiative, reducing cloud spend by 47% while holding performance SLAs — directly strengthening unit economics.
-        - Designed cost-aware auto-scaling strategies, optimizing resource utilization across 200+ microservices.
-        - Established FinOps practices and tooling for continuous cost monitoring across engineering teams.
-    - heading: Supply Chain & Logistics Systems
+        - Reduced cost per order by 50%.
+        - Led a company-wide infrastructure optimization that cut cloud spend by 47% while holding performance SLAs, with cost-aware auto-scaling across 200+ microservices and FinOps tooling for continuous cost monitoring.
+        - Inventory control systems that reduced carrying costs and waste by 35%.
+    - heading: Engineering Leverage & AI
       points:
-        - Designed the end-to-end supply-chain technology stack — dark-store management, mother-hub operations, and inbound/outbound logistics workflows.
-        - Implemented inventory control systems for precise stock management, reducing carrying costs and waste by 35%.
-        - Built a last-mile logistics optimization engine integrating route planning, rider allocation, and delivery prediction models.
-    - heading: Technical Leadership
+        - Drove AI-native engineering practices as the engineering org went from %ORGPEAK% to %ORG% engineers.
+        - Built a GenAI development platform that lets cross-functional teams ship production AI, with built-in observability, cost tracking and A/B testing.
+        - Set company-wide practices — GitOps, infrastructure-as-code, automated testing and observability-first design.
+    - heading: Growing Technical Leaders
       points:
-        - Defined the technical roadmap and architecture standards across platform, data, and infrastructure domains.
-        - Mentored 20+ engineers across teams, establishing a culture of technical excellence and operational discipline.
-        - Drove adoption of modern practices — GitOps, infrastructure-as-code, automated testing, and observability-first design.
+        - Built the staff+ IC track from zero to %STAFFPLUS% engineers.
+        - Lead the Infrastructure Platform team of %TEAM% engineers — hiring, growing and setting direction.
+        - Mentored 20+ engineers across teams and set the design-review culture.
   stack: [Kubernetes, AWS, Microservices, "Dify (Agentic AI)", Python, Go, OpenSearch, Redis, PostgreSQL, MongoDB, Kafka, Prometheus, Grafana]
 
 - role: Engineering Lead

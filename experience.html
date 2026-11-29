@@ -6,7 +6,7 @@ permalink: /experience/
 <article class="page wrap">
   <header class="page-head">
     <h1>Experience</h1>
-    <p class="page-subtitle">13+ years across ML platforms, search, distributed systems, and supply chain.</p>
+    <p class="page-subtitle">{% include years.html %} years across ML platforms, search, distributed systems, and supply chain.</p>
   </header>
 
   <div class="timeline">
@@ -14,7 +14,12 @@ permalink: /experience/
     <section class="exp-item">
       <header class="exp-head">
         <div>
+          {%- if job.current -%}
+          <h2 class="exp-role">{{ site.profile.role }}</h2>
+          {%- if site.profile.previous_role -%}<p class="exp-previous">Previously {{ site.profile.previous_role }}</p>{%- endif -%}
+          {%- else -%}
           <h2 class="exp-role">{{ job.role }}</h2>
+          {%- endif -%}
           <p class="exp-company">
             {%- if job.url -%}<a href="{{ job.url }}" target="_blank" rel="noopener">{{ job.company }}</a>{%- else -%}{{ job.company }}{%- endif -%}
             {%- if job.location %} · {{ job.location }}{% endif -%}
@@ -23,11 +28,11 @@ permalink: /experience/
         <span class="exp-period">{{ job.period }}</span>
       </header>
 
-      {%- if job.summary -%}<p class="exp-summary">{{ job.summary }}</p>{%- endif -%}
+      {%- if job.summary -%}<p class="exp-summary">{% include profile-text.html text=job.summary %}</p>{%- endif -%}
 
       {%- if job.points -%}
       <ul class="exp-points">
-        {%- for p in job.points -%}<li>{{ p }}</li>{%- endfor -%}
+        {%- for p in job.points -%}<li>{% include profile-text.html text=p %}</li>{%- endfor -%}
       </ul>
       {%- endif -%}
 
@@ -35,7 +40,7 @@ permalink: /experience/
       <div class="exp-group">
         {%- if g.heading -%}<h3>{{ g.heading }}</h3>{%- endif -%}
         <ul class="exp-points">
-          {%- for p in g.points -%}<li>{{ p }}</li>{%- endfor -%}
+          {%- for p in g.points -%}<li>{% include profile-text.html text=p %}</li>{%- endfor -%}
         </ul>
       </div>
       {%- endfor -%}

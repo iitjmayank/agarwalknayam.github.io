@@ -2,10 +2,26 @@
 # TODO: edit these to taste — they appear in the title bar, footer,
 # and SEO/social metadata.
 title: Mayank Agarwal
-tagline: "Principal Architect at Zepto — building ML platforms, search & supply-chain systems at scale."   # short phrase shown under the name on the home page
+tagline: "I set technical direction across the company, and still build the hardest parts myself."   # shown under the role line on the home page
 description: >-
   Personal website of Mayank Agarwal — writing, projects, and notes.
 author: Mayank Agarwal
+
+# ─── Profile: the single source for role & experience ─────────
+# Every page reads these (home, about, experience, structured data,
+# llms.txt, the default share card), so a title change happens here only.
+# Years of experience are computed from career_start; see _includes/years.html.
+profile:
+  role: "Distinguished Engineer (VP)"
+  previous_role: "Principal Architect / Sr. Director"
+  company: Zepto
+  company_url: "https://www.zepto.com/"
+  reports_to: CTO
+  team_size: "30+"          # Infrastructure Platform team I lead
+  staff_plus: "25"          # staff+ IC org I grew from zero
+  eng_org: "450+"           # engineering org today
+  eng_org_peak: "800+"      # engineering org at its peak, before AI adoption
+  career_start: 2013-07-01   # first full-time role (Microsoft, July 2013)
 
 # ─── URLs ──────────────────────────────────────────────────────
 # Custom domain (also set in the CNAME file). For a project-page

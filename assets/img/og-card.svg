@@ -2,7 +2,7 @@
   <rect width="1200" height="630" fill="#fafaf8"/>
   <rect x="0" y="0" width="1200" height="12" fill="#b4502d"/>
   <text x="90" y="255" font-family="Georgia, 'Times New Roman', serif" font-size="94" font-weight="500" fill="#16150f" letter-spacing="-3">Mayank Agarwal</text>
-  <text x="94" y="325" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#6b6a63">Principal Architect at Zepto</text>
+  <text id="role" x="94" y="325" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#6b6a63">Distinguished Engineer (VP) at Zepto</text>
   <text x="94" y="398" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#3a3833">ML platforms · Search · Supply chain · AI agents</text>
   <line x1="94" y1="540" x2="360" y2="540" stroke="#e6e4dc" stroke-width="2"/>
   <text x="94" y="585" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#b4502d">agarwalknayam.com</text>

@@ -1,0 +1,14 @@
+{%- comment -%}
+Whole years of experience since site.profile.career_start, e.g. "13+".
+Computed at build time; on HTML pages a small script in the default layout
+refreshes it in the browser, so it stays current between rebuilds.
+Usage: {% include years.html %}  (HTML)   {% include years.html plain=true %}  (text)
+{%- endcomment -%}
+{%- assign _start = site.profile.career_start -%}
+{%- assign _sy = _start | date: "%Y" | plus: 0 -%}
+{%- assign _sm = _start | date: "%m" | plus: 0 -%}
+{%- assign _ny = site.time | date: "%Y" | plus: 0 -%}
+{%- assign _nm = site.time | date: "%m" | plus: 0 -%}
+{%- assign _years = _ny | minus: _sy -%}
+{%- if _nm < _sm -%}{%- assign _years = _years | minus: 1 -%}{%- endif -%}
+{%- if include.plain -%}{{ _years }}+{%- else -%}<span data-years-since="{{ _start | date: '%Y-%m' }}">{{ _years }}+</span>{%- endif -%}
