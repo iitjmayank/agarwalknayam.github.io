@@ -1,0 +1,37 @@
+---
+layout: none
+permalink: /llms-full.txt
+---
+{%- comment -%}
+Full-text companion to llms.txt (https://llmstxt.org): every post as plain
+text, so AI answer engines can read the site in one request. Inline SVG
+diagrams are dropped; their figure text isn't useful out of context.
+{%- endcomment -%}
+# {{ site.title }}
+
+> {{ site.profile.role }} at {{ site.profile.company }} (Bangalore, India), reporting to the {{ site.profile.reports_to }}: an IC leader with company-wide technical direction across search, ML, supply chain and platform for an engineering org of {{ site.profile.eng_org }}, still hands-on. Grew the staff+ IC track from zero to {{ site.profile.staff_plus }} and leads the Infrastructure Platform team of {{ site.profile.team_size }}. {% include years.html plain=true %} years building 0-to-1 ML platforms, search infrastructure, and supply-chain systems at scale.
+
+Site: {{ site.url }}/ · About: {{ '/about/' | absolute_url }} · Experience: {{ '/experience/' | absolute_url }} · LinkedIn: {{ site.social.linkedin }}
+
+## Published elsewhere
+{% for item in site.data.featured %}
+- {{ item.title }} ({{ item.publisher }}, {{ item.date | date: "%B %Y" }}{% if item.kind == "authored" %}, co-author{% endif %}): {{ item.url }}{% if item.note %} — {{ item.note }}{% endif %}
+{%- endfor %}
+
+{% for post in site.posts -%}
+{%- assign parts = post.content | split: '<figure class="diagram">' -%}
+{%- capture body -%}
+{%- for part in parts -%}
+{%- if forloop.first -%}{{ part }}{%- else -%}{{ part | split: '</figure>' | last }}{%- endif -%}
+{%- endfor -%}
+{%- endcapture %}
+---
+
+# {{ post.title }}
+
+URL: {{ post.url | absolute_url }}
+Published: {{ post.date | date: "%B %-d, %Y" }}
+{% if post.description %}Summary: {{ post.description }}
+{% endif %}
+{{ body | strip_html | replace: "&amp;", "&" | replace: "&lt;", "<" | replace: "&gt;", ">" | replace: "&quot;", '"' | replace: "&#39;", "'" | replace: "&rsquo;", "'" | replace: "&lsquo;", "'" | replace: "&ldquo;", '"' | replace: "&rdquo;", '"' | replace: "&mdash;", "—" | replace: "&ndash;", "–" | replace: "&hellip;", "…" | replace: "&nbsp;", " " | replace: "&rarr;", "→" }}
+{% endfor %}

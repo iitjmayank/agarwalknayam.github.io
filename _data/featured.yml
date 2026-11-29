@@ -1,0 +1,22 @@
+# Work published elsewhere — by me or about my work. Used in the Person
+# structured data (_includes/structured-data.html) and llms-full.txt.
+# kind: authored (I'm a listed author) | coverage (written by others)
+
+- title: "How Zepto powers sub-second search using OpenSearch Service OR2 instances"
+  url: https://aws.amazon.com/blogs/big-data/how-zepto-powers-sub-second-search-using-opensearch-service-or2-instances/
+  publisher: Amazon Web Services
+  date: 2026-08-17
+  kind: authored
+
+- title: "Commerce at Scale: Zepto Reduces Latency by 40% With MongoDB"
+  url: https://mongodb.com/company/blog/innovation/commerce-scale-zepto-reduces-latency-by-40-percent-mongodb
+  publisher: MongoDB
+  date: 2024-12-17
+  kind: coverage
+  note: My MongoDB.local Bengaluru talk on Zepto's move to MongoDB Atlas
+
+- title: "How MongoDB Helped Zepto Reduce Latency by 40%"
+  url: https://analyticsindiamag.com/ai-features/how-mongodb-helped-zepto-reduce-latency-by-40/
+  publisher: Analytics India Magazine
+  date: 2025-01-16
+  kind: coverage

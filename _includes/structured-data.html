@@ -1,8 +1,10 @@
 {%- comment -%}
-Rich Person schema for the home page — enriches the entity for search
-engines (Knowledge Panel) and AI models beyond what jekyll-seo-tag emits.
+Rich Person schema for the home and About pages — enriches the entity for
+search engines (Knowledge Panel) and AI answer engines beyond what
+jekyll-seo-tag emits. sameAs = my own profiles; subjectOf = published work
+by or about me (_data/featured.yml).
 {%- endcomment -%}
-{%- if page.url == "/" -%}
+{%- if page.url == "/" or page.url == "/about/" -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -11,6 +13,7 @@ engines (Knowledge Panel) and AI models beyond what jekyll-seo-tag emits.
   "name": "{{ site.author }}",
   "url": "{{ site.url }}{{ site.baseurl }}/",
   "image": "{{ '/assets/img/og-card.png' | absolute_url }}",
+  "description": {{ site.description | strip | jsonify }},
   "jobTitle": "{{ site.profile.role }}",
   "worksFor": { "@type": "Organization", "name": "{{ site.profile.company }}", "url": "{{ site.profile.company_url }}" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology, Jodhpur" },
@@ -20,14 +23,30 @@ engines (Knowledge Panel) and AI models beyond what jekyll-seo-tag emits.
     "{{ site.social.linkedin }}",
     "https://github.com/{{ site.social.github }}"
   ],
+  "subjectOf": [
+    {%- for item in site.data.featured %}
+    {
+      "@type": "Article",
+      "headline": {{ item.title | jsonify }},
+      "url": "{{ item.url }}",
+      "datePublished": "{{ item.date | date: '%Y-%m-%d' }}",
+      "publisher": { "@type": "Organization", "name": {{ item.publisher | jsonify }} }
+      {%- if item.kind == "authored" -%},
+      "author": { "@id": "{{ site.url }}/#person" }
+      {%- endif %}
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ],
   "knowsAbout": [
-    "ML Infrastructure",
+    "Technical Strategy",
     "Distributed Systems",
     "Search Architecture",
+    "ML Infrastructure",
     "Supply Chain Systems",
-    "Real-time Data Pipelines",
     "Agentic AI",
-    "DevOps"
+    "AI Coding Agents",
+    "Site Reliability",
+    "Cloud Cost Optimization"
   ]
 }
 </script>
