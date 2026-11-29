@@ -2,6 +2,7 @@
 title: "What Choosing IC Has Taught Me"
 subtitle: "Reconstructing a career decision — and why I no longer see IC and management as separate tracks."
 date: 2026-07-03
+image: /assets/img/posts/what-choosing-ic-has-taught-me.png
 tags: [career, leadership]
 ---
 

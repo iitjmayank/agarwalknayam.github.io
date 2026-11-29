@@ -1,0 +1,19 @@
+{%- comment -%}
+Post list with cover thumbnails. Usage: {% include post-list.html posts=site.posts %}
+{%- endcomment -%}
+<ul class="post-list">
+  {%- for post in include.posts -%}
+  <li class="post-row">
+    <a class="post-row-link" href="{{ post.url | relative_url }}">
+      {%- if post.image -%}
+      <img class="post-row-thumb" src="{{ post.image | relative_url }}" alt="" width="1200" height="630" loading="lazy">
+      {%- endif -%}
+      <span class="post-row-body">
+        <span class="post-row-title">{{ post.title }}</span>
+        {%- if post.subtitle -%}<span class="post-row-sub">{{ post.subtitle }}</span>{%- endif -%}
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      </span>
+    </a>
+  </li>
+  {%- endfor -%}
+</ul>

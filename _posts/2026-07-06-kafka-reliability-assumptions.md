@@ -2,6 +2,7 @@
 title: "Kafka Reliability Assumptions That Will Cost You Orders"
 subtitle: "Engineering notes from production experience with high-throughput event-driven systems."
 date: 2026-07-06
+image: /assets/img/posts/kafka-reliability-assumptions.png
 tags: [kafka, reliability, systems]
 mermaid: true
 ---

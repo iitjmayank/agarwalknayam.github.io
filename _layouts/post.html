@@ -2,6 +2,9 @@
 layout: default
 ---
 <article class="post wrap">
+  {%- if page.image contains "/assets/img/posts/" -%}
+  <img class="post-banner" src="{{ page.image | replace: '.png', '-banner.png' | relative_url }}" alt="" width="1200" height="360">
+  {%- endif -%}
   <header class="post-head">
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
