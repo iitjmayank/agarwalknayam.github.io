@@ -32,6 +32,8 @@ Outside India, it is moving even faster. Meta launched its personal agent, Muse,
 <figcaption>Estimates from Apptopia (mid September) and Evercore ISI (October and November), 2026</figcaption>
 </figure>
 
+Even before agents buy on their own, people already start shopping in AI chats. In the US, [Adobe saw visits to retail sites from AI tools grow 163% on Thanksgiving Day 2026](https://business.adobe.com/resources/holiday-shopping-report) compared with a year earlier.
+
 A startup called Instinct gives you an agent you simply text. Its founder says [about 40% of users share their credit card after roughly three weeks](https://eu.36kr.com/en/p/4003952149663618). People use it to book travel, cancel unused subscriptions, and reserve tables.
 
 These are early numbers, and most come from the companies themselves. But the pattern is clear. People first hand over the chores they hate. Then they hand over the card.
@@ -183,6 +185,7 @@ So I will leave you with one question.
 - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026), OpenRouter
 - [Muse daily usage estimates from Evercore ISI](https://finance.yahoo.com/markets/article/everyone-stopped-talking-about-metas-muse-ai-the-usage-data-tells-a-different-story-155853511.html), Yahoo Finance
 - [Muse early adoption estimates from Apptopia](https://www.fool.com/investing/2026/09/23/meta-s-muse-ai-agent-sees-fastest-adoption-since-chatgpt-time-to-buy-meta-stock/), The Motley Fool
+- [2026 Holiday Shopping Trends](https://business.adobe.com/resources/holiday-shopping-report), Adobe Digital Insights
 - [Interview with the founder of Instinct](https://eu.36kr.com/en/p/4003952149663618), 36Kr
 - [Amazon blocks Meta's Muse agent](https://techrepublic.com/article/news-amazon-blocks-meta-muse), TechRepublic
 - [Razorpay and NPCI launch agentic payments](https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/), Razorpay
