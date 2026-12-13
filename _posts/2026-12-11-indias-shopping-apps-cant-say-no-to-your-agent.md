@@ -156,7 +156,7 @@ Two more things change.
 
 Four things could slow this down or change the ending.
 
-- **Small baskets.** A cut of a ₹400 order is very little money. It is not clear who can afford to pay the agent on orders that small.
+- **Small baskets.** A cut of a ₹400 order is very little money. The cost of running the agent is falling fast: [on OpenRouter, the price agents paid per million tokens fell 88% in 2026](https://openrouter.ai/state-of-ai/2026#ch-5), from $1.00 in January to $0.12 in November. But it is still not clear who can afford to pay the agent on orders that small.
 - **We like to browse.** A lot of shopping is unplanned. An agent buys the list and nothing else. For clothes and gifts, people may still want to look around.
 - **Reach.** Early users are English-speaking and live in big cities. For the rest of India, the agent must work well in voice and in local languages.
 - **Trust breaks fast.** One wrong ₹5,000 order can undo months of good work.
@@ -180,6 +180,7 @@ So I will leave you with one question.
 ## Sources
 
 - [Meta says Muse has passed 10 million users](https://superintelligencenews.com/applications/ai-agent-muse-10-million-users/), Superintelligence News
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026), OpenRouter
 - [Muse daily usage estimates from Evercore ISI](https://finance.yahoo.com/markets/article/everyone-stopped-talking-about-metas-muse-ai-the-usage-data-tells-a-different-story-155853511.html), Yahoo Finance
 - [Muse early adoption estimates from Apptopia](https://www.fool.com/investing/2026/09/23/meta-s-muse-ai-agent-sees-fastest-adoption-since-chatgpt-time-to-buy-meta-stock/), The Motley Fool
 - [Interview with the founder of Instinct](https://eu.36kr.com/en/p/4003952149663618), 36Kr
