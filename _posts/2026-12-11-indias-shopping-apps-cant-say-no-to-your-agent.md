@@ -51,11 +51,11 @@ But job one is where the ad money lives. A sponsored listing works because a hum
 
 This is not small money. Amazon's ad business alone made [$19.8 billion in one quarter of 2026](https://www.newsweek.com/how-ai-agents-are-changing-online-shopping-12590296).
 
-India has its own version. Ads on quick commerce apps are one of the fastest-growing ad businesses in the country. Agencies say brands now put [15 to 20% of their digital ad money](https://india-marketing.jp/en/india-news/india-quick-commerce-advertising-blinkit-zepto-instamart-2026/) there.
+India has its own version. WPP Media expects brands to spend [₹30,360 crore on ads inside shopping apps in 2026](https://bestmediainfo.com/mediainfo/advertising/retail-media-and-ctv-to-power-indias-rs-2-lakh-crore-adex-in-2026-wpp-media-tyny-10890683), up 25% in a year. That is about 15% of all the ad money spent in the country. Amazon and Flipkart are the biggest, and quick commerce apps are growing fastest.
 
 <figure class="diagram">
-{% include diagrams/commerce/qcom-ad-spend.svg %}
-<figcaption>Pitch Madison Advertising Report 2026, as reported by Digistex · the 2026 figure is a projection</figcaption>
+{% include diagrams/commerce/commerce-ad-spend.svg %}
+<figcaption>WPP Media, This Year Next Year, December 2025 edition, as reported by Bestmediainfo · the 2026 figure is a projection</figcaption>
 </figure>
 
 All of that money is paid for a place on a screen that the agent never looks at.
@@ -186,8 +186,7 @@ So I will leave you with one question.
 - [Amazon blocks Meta's Muse agent](https://techrepublic.com/article/news-amazon-blocks-meta-muse), TechRepublic
 - [Razorpay and NPCI launch agentic payments](https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/), Razorpay
 - [How AI agents are changing online shopping](https://www.newsweek.com/how-ai-agents-are-changing-online-shopping-12590296), Newsweek
-- [Quick commerce ad spend in India, Pitch Madison figures](https://www.digistex4u.com/blog/quick-commerce-retail-media-advertising-d2c-india-2026), Digistex
-- [Quick commerce as an ad medium in India](https://india-marketing.jp/en/india-news/india-quick-commerce-advertising-blinkit-zepto-instamart-2026/), India Marketing
+- [Retail media and CTV to power India's ₹2 lakh crore adex in 2026](https://bestmediainfo.com/mediainfo/advertising/retail-media-and-ctv-to-power-indias-rs-2-lakh-crore-adex-in-2026-wpp-media-tyny-10890683), WPP Media This Year Next Year, via Bestmediainfo
 - [The Rise of Quick Commerce: Marketing Strategies for Ultra-Fast Delivery](https://www.ijcrt.org/papers/IJCRT26A3128.pdf), Mehta and Nair, International Journal of Creative Research Thoughts, March 2026
 - [How retailers can win with AI shopping agents](https://www.bcg.com/publications/2026/retailers-win-ai-shopping-agents), BCG
 - [Imagining the ad business hiding inside Meta's Muse](https://digiday.com/marketing/future-of-marketing-briefing-imagining-the-ad-business-hiding-inside-metas-muse/), Digiday
