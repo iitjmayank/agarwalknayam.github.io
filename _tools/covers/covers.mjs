@@ -196,6 +196,22 @@ const ART = {
     s += text(215, 455, 'identical cells, each ~500K agents', { size: 19 });
     return s;
   },
+  // One request fans out to every app; the agent picks on price and speed.
+  agentShopping() {
+    let s = '';
+    s += box(0, 170, 150, 90, { fill: C.ink, stroke: C.ink, rx: 18 });
+    s += text(75, 210, 'agent', { size: 17, fill: C.bg });
+    s += text(75, 240, '"get milk"', { size: 21, fill: C.bg, weight: 700 });
+    [['App A', '₹32 · 8 min', false], ['App B', '₹34 · 15 min', false], ['App C', '₹31 · 10 min', true]].forEach(([name, meta, pick], i) => {
+      const y = 40 + i * 130;
+      s += box(250, y, 180, 90, { fill: pick ? C.accent : C.tint, stroke: pick ? C.accent : C.line, op: pick ? 0.9 : 1 });
+      s += text(340, y + 38, name, { size: 21, fill: pick ? C.bg : C.ink, weight: 700 });
+      s += text(340, y + 66, meta, { size: 17, fill: pick ? C.bg : C.muted });
+      s += line(`M152 215 C200 215, 200 ${y + 45}, 244 ${y + 45}`, { stroke: pick ? C.accent : C.line, sw: pick ? 3.5 : 2.5, dash: pick ? undefined : '6 7' });
+    });
+    s += text(215, 455, 'no banner gets a look', { size: 19 });
+    return s;
+  },
 };
 
 const POSTS = [
@@ -210,6 +226,7 @@ const POSTS = [
   { slug: 'agents-are-not-web-services', label: 'AGENT RUNTIME · PART 1 OF 3', title: ['Agents Are Not', 'Web Services'], art: 'agentsShape' },
   { slug: 'runtime-for-your-first-few-hundred-agents', label: 'AGENT RUNTIME · PART 2 OF 3', title: ['A Runtime for Your', 'First Few Hundred', 'Agents'], art: 'agentsBaseline' },
   { slug: 'runtime-for-millions-of-agents', label: 'AGENT RUNTIME · PART 3 OF 3', title: ['A Runtime for', 'Millions of Agents'], art: 'agentsCells' },
+  { slug: 'indias-shopping-apps-cant-say-no-to-your-agent', label: 'AGENTIC COMMERCE · INDIA', title: ["India's Shopping", "Apps Can't Say No", 'to Your Agent'], art: 'agentShopping' },
 ];
 
 const ARROW_DEFS = `<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5" fill="none" stroke="${C.line}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>`;
@@ -256,6 +273,24 @@ ${text(92, 562, 'agarwalknayam.com', { size: 24, fill: C.accent, anchor: 'start'
   fs.writeFileSync(svgPath, svg);
   await sharp(Buffer.from(svg)).png().toFile(path.join(ROOT, 'assets/img/og-card.png'));
   console.log('assets/img/og-card.png', `(${field('role')} at ${field('company')})`);
+}
+
+// X/Twitter profile header (1500x500). The avatar covers the bottom-left, so
+// content sits right of centre.
+{
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+${ARROW_DEFS}
+<rect width="1500" height="500" fill="${C.bg}"/>
+<rect width="1500" height="10" fill="${C.accent}"/>
+${labelSvg(450, 150, 'DISTINGUISHED ENGINEER · ZEPTO')}
+<text x="450" y="228" font-family="${SERIF}" font-size="52" fill="${C.ink}" letter-spacing="-1">Systems at scale,</text>
+<text x="450" y="290" font-family="${SERIF}" font-size="52" fill="${C.ink}" letter-spacing="-1">and the agents that run on them.</text>
+${text(452, 344, 'Search · ML · Supply chain · Platform · AI agents', { size: 24, anchor: 'start' })}
+${text(452, 400, 'agarwalknayam.com', { size: 24, fill: C.accent, anchor: 'start', weight: 700 })}
+<g transform="translate(1180 120) scale(0.56)">${ART.agentsCells()}</g>
+</svg>`;
+  await sharp(Buffer.from(svg)).png().toFile(path.join(ROOT, 'assets/img/x-header.png'));
+  console.log('assets/img/x-header.png');
 }
 
 fs.mkdirSync(OUT, { recursive: true });
