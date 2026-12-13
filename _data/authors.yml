@@ -1,0 +1,7 @@
+# Read by jekyll-seo-tag: posts' `author` (default site.author) is looked up
+# here, so every post's BlogPosting links its author to the About page, which
+# carries the full Person schema with sameAs (_includes/structured-data.html).
+"Mayank Agarwal":
+  name: Mayank Agarwal
+  url: https://agarwalknayam.com/about/
+  twitter: agarwalknayam

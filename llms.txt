@@ -20,3 +20,4 @@ layout: none
 - Email: {{ site.social.email }}
 - LinkedIn: {{ site.social.linkedin }}
 - GitHub: https://github.com/{{ site.social.github }}
+- X: https://x.com/{{ site.social.twitter }}

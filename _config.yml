@@ -62,11 +62,12 @@ nav:
 image: /assets/img/og-card.png     # default Open Graph / share image
 twitter:
   card: summary_large_image        # large image card on X/Twitter
+  username: agarwalknayam          # twitter:site / twitter:creator
 
 # ─── Social links (footer). Leave blank to hide. ───────────────
 social:
   github:   iitjmayank
-  twitter:  ""                                       # handle without the @
+  twitter:  agarwalknayam                              # X handle, without the @
   linkedin: "https://www.linkedin.com/in/agarwalknayam/"
   email:    "agarwal.knayam@gmail.com"
 

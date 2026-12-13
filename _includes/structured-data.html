@@ -1,10 +1,10 @@
 {%- comment -%}
-Rich Person schema for the home and About pages — enriches the entity for
+Rich Person schema for the home, About and every post page — enriches the entity for
 search engines (Knowledge Panel) and AI answer engines beyond what
 jekyll-seo-tag emits. sameAs = my own profiles; subjectOf = published work
 by or about me (_data/featured.yml).
 {%- endcomment -%}
-{%- if page.url == "/" or page.url == "/about/" -%}
+{%- if page.url == "/" or page.url == "/about/" or page.layout == "post" -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,7 +21,8 @@ by or about me (_data/featured.yml).
   "email": "mailto:{{ site.social.email }}",
   "sameAs": [
     "{{ site.social.linkedin }}",
-    "https://github.com/{{ site.social.github }}"
+    "https://github.com/{{ site.social.github }}"{% if site.social.twitter != "" %},
+    "https://x.com/{{ site.social.twitter }}"{% endif %}
   ],
   "subjectOf": [
     {%- for item in site.data.featured %}
